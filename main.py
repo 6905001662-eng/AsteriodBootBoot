@@ -10,11 +10,8 @@ from asteroidfield import AsteroidField
 
 def main():
     print(f"Starting Asteroids")
-    print(f"Screen width:", SCREEN_WIDTH)
-    print(f"Screen height:", SCREEN_HEIGHT)
 
     pygame.init()
-
     clock = pygame.time.Clock()
     dt: float = 0.0
     
